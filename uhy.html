@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YEB'S HIGH INTERNATIONAL SCHOOL</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e4f1ff, #fff0f7);
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    border: 3px solid #092d91;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #9bb9e5;
+}
+
+/* SCHOOL HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 25px;
+    background: linear-gradient(120deg, #dcecff, white);
+    border-bottom: 7px solid #ed3694;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.school-name {
+    text-align: center;
+}
+
+.school-name h1 {
+    color: #061d69;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.school-name p {
+    color: #ed3694;
+    font-size: 19px;
+    font-style: italic;
+}
+
+/* FORM HEADING */
+.form-title {
+    background: linear-gradient(90deg, #061c68, #0759c9);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin: 20px auto;
+    width: 65%;
+    border-radius: 50px;
+    box-shadow: 0 5px 12px #8ba9e4;
+    font-size: 25px;
+}
+
+.form-content {
+    padding: 25px 35px;
+}
+
+.section-title {
+    background: linear-gradient(90deg, #06277e, #0862c9);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 30px 30px 30px 5px;
+    width: fit-content;
+    min-width: 280px;
+    margin-top: 25px;
+    font-size: 19px;
+}
+
+/* INPUT FIELDS */
+.input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #0757bd;
+    border-radius: 13px;
+    font-size: 16px;
+    outline: none;
+    background: #fbfdff;
+}
+
+input:focus {
+    border-color: #ed3694;
+    box-shadow: 0 0 8px #f5a8ce;
+}
+
+/* GENDER */
+.gender-options {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.gender-options label {
+    flex: 1;
+    text-align: center;
+    padding: 22px 10px;
+    border: 2px solid #0862d1;
+    border-radius: 15px;
+    background: #eff5ff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gender-options label:has(input:checked) {
+    background: #fce6f2;
+    border-color: #ed3694;
+}
+
+.gender-options input {
+    accent-color: #ed3694;
+    width: 18px;
+    height: 18px;
+}
+
+/* SUBMIT BUTTON */
+.submit-btn {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    margin: 35px auto 15px;
+    padding: 17px;
+    border: 3px solid white;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #061c68, #0869d9);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 12px #9bb9e5;
+}
+
+.submit-btn:hover {
+    background: #ed3694;
+}
+
+.footer {
+    text-align: center;
+    color: #092d91;
+    padding: 20px;
+    border-top: 3px solid #ed3694;
+    font-weight: bold;
+}
+
+@media(max-width: 650px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .school-name h1 {
+        font-size: 21px;
+    }
+
+    .input-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gender-options {
+        flex-direction: column;
+    }
+
+    .form-title {
+        width: 90%;
+        font-size: 20px;
+    }
+
+    .form-content {
+        padding: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <img src="tyu.png"
+             alt="YEB'S School Logo"
+             class="logo">
+
+        <div class="school-name">
+
+            <h1>YEB'S HIGH INTERNATIONAL SCHOOL</h1>
+
+            <p>Perseverance • Conquers • Difficulties</p>
+
+        </div>
+
+    </header>
+
+    <h2 class="form-title">
+         STUDENTS FORMS
+    </h2>
+
+    <div class="form-content">
+
+        <form>
+
+            <h3 class="section-title">
+                 1. WARD'S DETAILS
+            </h3>
+
+            <div class="input-grid">
+
+                <input type="text"
+                       placeholder="Enter last name"
+                       required>
+
+                <input type="text"
+                       placeholder="Enter first name"
+                       required>
+
+                <input type="text"
+                       placeholder="Any other names">
+
+                <input type="date"
+                       name="date_of_birth"
+                       required>
+
+            </div>
+
+            <h3 class="section-title">
+                 2. GENDER
+            </h3>
+
+            <div class="gender-options">
+
+                <label>
+                    
+                    <input type="radio"
+                           name="gender"
+                           value="Male"
+                           required>
+                    Male
+                </label>
+
+                <label>
+                    
+                    <input type="radio"
+                           name="gender"
+                           value="Female">
+                    Female
+                </label>
+
+                <label>
+                    
+                    <input type="radio"
+                           name="gender"
+                           value="Other">
+                    Other
+                </label>
+
+            </div>
+
+            <button class="submit-btn" type="submit">
+                ➤ SUBMIT
+            </button>
+            <form action="goat.html" method="GET"></form>
+        </form>
+
+    </div>
+
+    <footer class="footer">
+        © YEB'S HIGH INTERNATIONAL SCHOOL
+        <br><br>
+        Quality Education for a Better Future
+    </footer>
+
+</div>
+
+</body>
+</html>
